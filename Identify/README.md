@@ -4,6 +4,8 @@
 
 ---
 
+![](img/log4shell.jpg)
+
 In 2021, a flaw nicknamed [**Log4Shell**](https://www.ibm.com/think/topics/log4shell) was found in Log4j, a small, free piece of code used for writing log files. Hardly anyone had heard of it. Overnight it became one of the most dangerous vulnerabilities in internet history, because Log4j was hidden inside thousands of products: web applications, VPN appliances, accounting and business software, even games.
 
 
@@ -35,6 +37,8 @@ That's how software gets built quickly and cheaply. But each component brings it
 So when the next Log4Shell happens, the answer is "we have a few servers, a website and some business apps", not which of them contain the vulnerable piece.
 
 ---
+
+![](img/SBOM.jpg)
 
 ## The answer: a Software Bill of Materials (SBOM)
 
@@ -72,7 +76,7 @@ That has changed. Mature open-source tools can now:
 - automatically scan servers, containers and applications to generate SBOMs;
 - collect them in a single web dashboard;
 - check them every day against public vulnerability databases;
-- send an email when a new vulnerability affects something you run.
+- send an email when a new vulnerability affects some thing you run.
 
 No licence fees, then. But **free software isn't a free solution.**
 
